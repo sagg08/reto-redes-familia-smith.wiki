@@ -1,5 +1,3 @@
-# Direccionamiento IP
- 
 Una dirección IP es como la dirección de una casa: sin ella, la información no sabría a quién llegar. Dividimos la red en tres partes, cada una con su propio rango de direcciones.
  
 ---
