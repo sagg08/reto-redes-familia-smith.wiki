@@ -1,5 +1,3 @@
-# Servicios y protocolos
- 
 Un protocolo es un conjunto de reglas que permite que dos equipos se entiendan. Estos son los que configuramos y usamos.
  
 ---
